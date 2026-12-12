@@ -121,6 +121,10 @@ The install scripts do not update the registry on Windows. They just download th
 
   If set, the script won't perform the installation. Instead, it displays what command line to use to consistently install the currently requested version of the .NET CLI. For example, if you specify version `latest`, it displays a link with the specific version so that this command can be used deterministically in a build script. It also displays the binary's location if you prefer to install or download it yourself.
 
+- **`-DownloadTimeout <SECONDS>`**
+
+  How long to wait for a download before it fails. The default is 1200 seconds (20 minutes).
+
 - **`-FeedCredential|--feed-credential`**
 
   Used as a query string to append to the Azure feed. It allows changing the URL to use non-public blob storage accounts.
